@@ -1,0 +1,1454 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bertram Boehm//Systemische Wochenimpulse 2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Systemische Wochenimpulse 2027
+NAME:Systemische Wochenimpulse 2027
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#5B8A8A
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wochenimpuls-2027-01@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270104T080000
+DTEND;TZID=Europe/Berlin:20270104T081500
+SUMMARY:Wochenimpuls 1: Wo stehe ich?
+DESCRIPTION:Ein neues Jahr beginnt selten bei null. Wir bringen unsere Fam
+ ilie\, unsere Geschichte und unsere offenen Fragen mit. Bevor man etwas 
+ ändert\, lohnt ein ehrlicher Blick darauf\, wo man gerade steht.\n\nÜBU
+ NG\n1. Legen Sie ein Blatt Papier quer vor sich.\n2. Zeichnen Sie einen P
+ unkt für sich selbst irgendwo auf das Blatt.\n3. Setzen Sie Punkte für 
+ die Menschen\, die Ihr Leben gerade am meisten bestimmen. Nah oder fern\,
+  je nach Gefühl\, ohne nachzudenken.\n4. Betrachten Sie das Bild eine Mi
+ nute lang schweigend. Was fällt Ihnen auf?\n\nFRAGE FÜR DIESE WOCHE\nWe
+ r steht mir in diesem Bild am nächsten\, und wer fehlt?\n\nAnregung zur 
+ Selbstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge
+ \, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm 
+ · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wo stehe ich?
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-02@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270111T080000
+DTEND;TZID=Europe/Berlin:20270111T081500
+SUMMARY:Wochenimpuls 2: Wer gehört dazu?
+DESCRIPTION:Zu einer Familie gehören mehr Menschen\, als am Weihnachtstis
+ ch sitzen: die Verstorbenen\, die Ausgeschlossenen\, frühere Partner der
+  Eltern\, Kinder\, die nicht leben durften. In der Aufstellungsarbeit zei
+ gt sich immer wieder: Wer vergessen wird\, wirkt trotzdem.\n\nÜBUNG\n1. 
+ Schreiben Sie in die Mitte eines Blattes Ihren Namen.\n2. Darum herum: El
+ tern\, Geschwister\, Großeltern.\n3. Ergänzen Sie\, wen Sie kennen: fr
+ üh Verstorbene\, frühere Partner der Eltern\, Halbgeschwister\, Mensche
+ n\, über die nicht gesprochen wird.\n4. Wo Sie nichts wissen\, malen Sie
+  einfach ein Fragezeichen.\n\nFRAGE FÜR DIESE WOCHE\nÜber wen in meiner
+  Familie wird nicht gesprochen?\n\nAnregung zur Selbstreflexion\, keine T
+ herapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um 
+ die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstell
+ ungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wer gehört dazu?
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-03@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270118T080000
+DTEND;TZID=Europe/Berlin:20270118T081500
+SUMMARY:Wochenimpuls 3: Der Stammbaum mit Daten
+DESCRIPTION:Daten erzählen Geschichten. Wer wann geboren wurde\, wer frü
+ h starb\, wer wann geheiratet hat oder fortging: In diesen Zahlen stecken
+  oft die Wendepunkte einer Familie.\n\nÜBUNG\n1. Nehmen Sie Ihr Blatt vo
+ n letzter Woche.\n2. Schreiben Sie zu jeder Person\, was Sie wissen: Gebu
+ rtsjahr\, Todesjahr\, Heirat\, Umzug\, Flucht.\n3. Markieren Sie Ereignis
+ se\, die zeitlich nah beieinanderliegen\, zum Beispiel ein Tod kurz vor e
+ iner Geburt.\n4. Notieren Sie\, wen Sie fragen könnten\, um Lücken zu f
+ üllen.\n\nFRAGE FÜR DIESE WOCHE\nWelches Ereignis in meiner Familie hat
+  alles verändert?\n\nAnregung zur Selbstreflexion\, keine Therapie. In e
+ iner akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, tel
+ efonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Der Stammbaum mit Daten
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-04@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270125T080000
+DTEND;TZID=Europe/Berlin:20270125T081500
+SUMMARY:Wochenimpuls 4: Ein Familienbrett auf dem Küchentisch
+DESCRIPTION:In einer Aufstellung zeigen Stellvertreter im Raum\, wie ein S
+ ystem zueinander steht. Im Kleinen geht das auch mit Gegenständen. Oft s
+ ieht man auf dem Tisch\, was man im Kopf nicht ordnen kann.\n\nÜBUNG\n1.
+  Suchen Sie kleine Gegenstände: Knöpfe\, Münzen\, Steine. Einer steht 
+ für Sie.\n2. Stellen Sie Ihre engste Familie auf den Tisch. Achten Sie a
+ uf Abstand und Blickrichtung (eine Kerbe oder Markierung zeigt\, wohin je
+ mand schaut).\n3. Treten Sie zurück und betrachten Sie das Bild.\n4. Ver
+ schieben Sie probeweise nur eine Figur. Was verändert sich in Ihnen?\n\n
+ FRAGE FÜR DIESE WOCHE\nWohin schaue ich\, und wer schaut mich an?\n\nEIN
+ LADUNG\nVormerken: Der nächste Aufstellungstag in Eching ist am Samstag\
+ , 13. Februar 2027. Wer Aufstellungen erst einmal erleben möchte\, kommt
+  ohne eigenes Anliegen (50 €). boehm-familienaufstellungen.de/termine.h
+ tml\n\nAnregung zur Selbstreflexion\, keine Therapie. In einer akuten Kri
+ se: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.d
+ e.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Ein Familienbrett auf dem Küchentisch
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-05@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270201T080000
+DTEND;TZID=Europe/Berlin:20270201T081500
+SUMMARY:Wochenimpuls 5: Das Leben kommt von den Eltern
+DESCRIPTION:Was immer zwischen uns und unseren Eltern war: Das Leben haben
+  wir von ihnen. Das anzuerkennen heißt nicht\, alles gutzuheißen. Es he
+ ißt\, den Ursprung nicht zu bekämpfen\, aus dem man selbst kommt.\n\nÜ
+ BUNG\n1. Setzen Sie sich aufrecht hin\, beide Füße am Boden.\n2. Stelle
+ n Sie sich vor\, Ihre Mutter steht links hinter Ihnen\, Ihr Vater rechts 
+ hinter Ihnen.\n3. Spüren Sie nach\, wie es sich anfühlt\, die beiden im
+  Rücken zu haben. Ohne etwas zu verändern.\n4. Wenn es passt\, sagen Si
+ e innerlich: „Danke für das Leben.“ Wenn es nicht passt\, lassen Sie
+  es.\n5. Wenn Sie in Ihrer Familie Gewalt oder schwere Verletzungen erleb
+ t haben: Dieser Dank gilt allein dem Leben\, nicht dem\, was geschehen is
+ t. Fühlt er sich nicht stimmig an\, lassen Sie die Übung aus.\n\nFRAGE 
+ FÜR DIESE WOCHE\nWas fällt mir leichter: von der Mutter zu nehmen oder 
+ vom Vater?\n\nAnregung zur Selbstreflexion\, keine Therapie. In einer aku
+ ten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telefonseel
+ sorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das Leben kommt von den Eltern
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-06@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270208T080000
+DTEND;TZID=Europe/Berlin:20270208T081500
+SUMMARY:Wochenimpuls 6: Groß und klein
+DESCRIPTION:Eltern sind die Großen\, Kinder die Kleinen. Das bleibt so\, 
+ auch wenn die Kinder längst erwachsen sind. Viele Konflikte entstehen\, 
+ wenn ein Kind sich größer macht als die Eltern: wenn es sie erziehen\, 
+ retten oder richten will.\n\nÜBUNG\n1. Denken Sie an einen typischen Str
+ eit mit Vater oder Mutter.\n2. Fragen Sie sich ehrlich: Will ich in diese
+ m Moment\, dass er oder sie sich ändert?\n3. Stellen Sie sich vor\, Sie 
+ treten einen halben Schritt zurück und überlassen den Eltern ihr Leben.
+ \n4. Spüren Sie nach: Ist das eher Erleichterung oder Verlust?\n\nFRAGE 
+ FÜR DIESE WOCHE\nWo versuche ich\, meine Eltern zu erziehen?\n\nEINLADUN
+ G\nAm Samstag\, 13. Februar 2027\, ist Aufstellungstag in Eching (10–17
+  Uhr). Zum Kennenlernen können Sie ohne eigenes Anliegen dabei sein (50 
+ €)\, eine eigene Aufstellung kostet 250 € inkl. Vor- und Nachgespräc
+ h. Es gibt noch Plätze: boehm-familienaufstellungen.de/termine.html\n\nA
+ nregung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Tele
+ fonSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBe
+ rtram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Groß und klein
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-07@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270215T080000
+DTEND;TZID=Europe/Berlin:20270215T081500
+SUMMARY:Wochenimpuls 7: Was ich von meiner Mutter habe
+DESCRIPTION:Wir tragen von beiden Eltern etwas in uns\, ob wir wollen oder
+  nicht. Wer einen Elternteil ablehnt\, lehnt oft unbemerkt auch einen Tei
+ l von sich selbst ab.\n\nÜBUNG\n1. Schreiben Sie drei Eigenschaften auf\
+ , die Sie von Ihrer Mutter haben.\n2. Mindestens eine davon sollte eine s
+ ein\, die Sie an sich mögen.\n3. Lesen Sie die Liste laut vor und beginn
+ en Sie jeden Satz mit: „Von dir habe ich …“\n4. Achten Sie darauf\,
+  bei welchem Satz die Stimme sich verändert.\n\nFRAGE FÜR DIESE WOCHE\n
+ Welche Gabe meiner Mutter nutze ich\, ohne es zu merken?\n\nAnregung zur 
+ Selbstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge
+ \, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm 
+ · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Was ich von meiner Mutter habe
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-08@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270222T080000
+DTEND;TZID=Europe/Berlin:20270222T081500
+SUMMARY:Wochenimpuls 8: Was ich von meinem Vater habe
+DESCRIPTION:Wo der Vater fehlt\, abgewertet oder ausgeschlossen wurde\, fe
+ hlt oft auch Kraft: Mut\, nach außen zu gehen\, sich zu zeigen. Das gilt
+  für Söhne wie für Töchter.\n\nÜBUNG\n1. Schreiben Sie drei Eigensch
+ aften auf\, die Sie von Ihrem Vater haben.\n2. Wenn Sie ihn kaum kannten:
+  Was wissen Sie von ihm? Was erzählen andere?\n3. Lesen Sie die Liste la
+ ut vor: „Von dir habe ich …“\n4. Stellen Sie sich danach kurz vor\,
+  Ihr Vater stünde mit einem Abstand von drei Schritten vor Ihnen. Wie is
+ t dieser Abstand?\n\nFRAGE FÜR DIESE WOCHE\nWie viel Platz hat mein Vate
+ r in meinem Leben? (Für Töchter: Darf ich seine Tochter sein\, ohne sei
+ ne Vertraute zu sein?)\n\nAnregung zur Selbstreflexion\, keine Therapie. 
+ In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\,
+  telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Was ich von meinem Vater habe
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-09@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270301T080000
+DTEND;TZID=Europe/Berlin:20270301T081500
+SUMMARY:Wochenimpuls 9: Mein Platz in der Reihe
+DESCRIPTION:Ältestes\, Mittleres\, Jüngstes\, Einzelkind: Der Platz in d
+ er Geschwisterreihe prägt\, wie wir Verantwortung übernehmen und Raum e
+ innehmen. Jeder Platz hat seine eigene Last und seine eigene Freiheit.\n\
+ nÜBUNG\n1. Schreiben Sie alle Geschwister der Reihe nach auf\, sich selb
+ st eingeschlossen. Auch Fehl- und Totgeburten\, Halbgeschwister\, früh V
+ erstorbene\, soweit Sie davon wissen.\n2. Zählen Sie nach: Die wievielte
+  bin ich\, der wievielte bin ich?\n3. Notieren Sie\, was zu Ihrem Platz g
+ ehört: Was durften Sie\, was mussten Sie?\n\nFRAGE FÜR DIESE WOCHE\nSti
+ mmt die Zahl\, mit der ich mich in der Reihe zähle?\n\nAnregung zur Selb
+ streflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, k
+ ostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · b
+ oehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Mein Platz in der Reihe
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-10@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270308T080000
+DTEND;TZID=Europe/Berlin:20270308T081500
+SUMMARY:Wochenimpuls 10: Das vergessene Geschwister
+DESCRIPTION:Ein früh verstorbenes Kind wird in vielen Familien schnell ni
+ cht mehr erwähnt\, oft aus Schmerz. Für die Geschwister danach kann das
+  bedeuten\, einen leeren Platz mitzutragen\, ohne davon zu wissen.\n\nÜB
+ UNG\n1. Fragen Sie sich (oder\, wenn möglich\, Ihre Eltern): Gab es vor 
+ mir oder nach mir Kinder\, die nicht lebten?\n2. Wenn ja: Geben Sie diese
+ m Kind innerlich einen Platz in der Reihe.\n3. Sie können einen kleinen 
+ Stein auf Ihr Familienbrett vom Januar legen.\n4. Wenn Ihnen das nahegeht
+ \, nehmen Sie sich Zeit. Es muss nichts gelöst werden.\n\nFRAGE FÜR DIE
+ SE WOCHE\nWer gehört in meine Geschwisterreihe\, den ich bisher nicht mi
+ tgezählt habe?\n\nAnregung zur Selbstreflexion\, keine Therapie. In eine
+ r akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telefo
+ nseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das vergessene Geschwister
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-11@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270315T080000
+DTEND;TZID=Europe/Berlin:20270315T081500
+SUMMARY:Wochenimpuls 11: Alte Rollen\, neue Treffen
+DESCRIPTION:Bei Familientreffen fallen erwachsene Geschwister oft binnen M
+ inuten in alte Rollen zurück: die Vernünftige\, der Rebell\, das Nesth
+ äkchen. Wer die eigene Rolle erkennt\, kann sie wenigstens bewusst spiel
+ en.\n\nÜBUNG\n1. Geben Sie jedem Geschwister (und sich) einen Rollenname
+ n aus der Kindheit.\n2. Schreiben Sie dazu: Was hat diese Rolle für die 
+ Familie geleistet?\n3. Überlegen Sie: Welche Rolle würde ich heute lieb
+ er ablegen?\n\nFRAGE FÜR DIESE WOCHE\nWen in meiner Familie halte ich in
+  seiner alten Rolle fest?\n\nAnregung zur Selbstreflexion\, keine Therapi
+ e. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uh
+ r\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.
+ de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Alte Rollen\, neue Treffen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-12@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270322T080000
+DTEND;TZID=Europe/Berlin:20270322T081500
+SUMMARY:Wochenimpuls 12: Wer zuerst da war
+DESCRIPTION:In Systemen gilt eine einfache Ordnung: Wer früher da war\, h
+ at einen Vorrang in der Zeit. Das ist keine Wertung\, sondern Orientierun
+ g. Wo diese Ordnung übergangen wird\, entsteht häufig Unruhe\, in Famil
+ ien wie in Firmen.\n\nÜBUNG\n1. Denken Sie an ein System\, in dem es ger
+ ade knirscht: Familie\, Team\, Verein.\n2. Ordnen Sie die Beteiligten nac
+ h dem Zeitpunkt\, zu dem sie dazugekommen sind.\n3. Prüfen Sie: Hat jema
+ nd Neues einen Platz eingenommen\, der einem Früheren zusteht? Oder wird
+  ein Früherer übergangen?\n\nFRAGE FÜR DIESE WOCHE\nWo übergehe ich j
+ emanden\, der vor mir da war?\n\nEINLADUNG\nVormerken: Der nächste Aufst
+ ellungstag in Eching ist am Samstag\, 10. April 2027. Wer Aufstellungen e
+ rst einmal erleben möchte\, kommt ohne eigenes Anliegen (50 €). boehm-
+ familienaufstellungen.de/termine.html\n\nAnregung zur Selbstreflexion\, k
+ eine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und ru
+ nd um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienau
+ fstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wer zuerst da war
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-13@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270329T080000
+DTEND;TZID=Europe/Berlin:20270329T081500
+SUMMARY:Wochenimpuls 13: Ostern: Was weitergegeben wird
+DESCRIPTION:Ostern liegt gerade hinter uns. Feste sind Familienrituale: In
+  ihnen wird weitergegeben\, was einer Familie wichtig ist\, und manchmal 
+ auch\, was keiner ausspricht.\n\nÜBUNG\n1. Erinnern Sie sich an ein Oste
+ rfest Ihrer Kindheit. Wer war da\, wer fehlte?\n2. Was war die unausgespr
+ ochene Regel an diesem Tag?\n3. Überlegen Sie: Welches Ritual möchte ic
+ h übernehmen\, welches darf bei mir enden?\n\nFRAGE FÜR DIESE WOCHE\nWe
+ lche Familientradition trage ich weiter\, ohne sie gewählt zu haben?\n\n
+ Anregung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Tel
+ efonSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nB
+ ertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Ostern: Was weitergegeben wird
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-14@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270405T080000
+DTEND;TZID=Europe/Berlin:20270405T081500
+SUMMARY:Wochenimpuls 14: Die Waage
+DESCRIPTION:Zwischen Erwachsenen trägt eine Beziehung\, wenn Geben und Ne
+ hmen sich ungefähr ausgleichen. Wer nur gibt\, macht den anderen klein. 
+ Wer nur nimmt\, wird unfrei. Zwischen Eltern und Kindern gilt diese Waage
+  nicht: Dort fließt es von oben nach unten.\n\nÜBUNG\n1. Wählen Sie ei
+ ne erwachsene Beziehung: Partner\, Freundin\, Kollege.\n2. Zeichnen Sie e
+ ine Waage. Links\, was Sie geben\; rechts\, was Sie nehmen.\n3. Wie steht
+  die Waage? Seit wann?\n\nFRAGE FÜR DIESE WOCHE\nWo gebe ich mehr\, als 
+ der andere annehmen kann?\n\nEINLADUNG\nAm Samstag\, 10. April 2027\, ist
+  Aufstellungstag in Eching (10–17 Uhr). Zum Kennenlernen können Sie oh
+ ne eigenes Anliegen dabei sein (50 €)\, eine eigene Aufstellung kostet 
+ 250 € inkl. Vor- und Nachgespräch. Es gibt noch Plätze: boehm-familie
+ naufstellungen.de/termine.html\n\nAnregung zur Selbstreflexion\, keine Th
+ erapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um d
+ ie Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellu
+ ngen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Die Waage
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-15@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270412T080000
+DTEND;TZID=Europe/Berlin:20270412T081500
+SUMMARY:Wochenimpuls 15: Danken üben
+DESCRIPTION:Nehmen ist schwerer als Geben. Wer gibt\, bleibt unabhängig. 
+ Wer nimmt\, wird beschenkt und damit verbunden. Ein ehrlicher Dank ist ei
+ ne Form des Ausgleichs.\n\nÜBUNG\n1. Schreiben Sie jeden Abend dieser Wo
+ che einen Satz auf: „Heute habe ich von … bekommen: …“\n2. Wähle
+ n Sie am Ende der Woche einen Menschen\, dem Sie diesen Dank sagen.\n3. S
+ agen Sie ihn ohne Erklärung\, ohne Gegengeschenk.\n\nFRAGE FÜR DIESE WO
+ CHE\nWas fällt mir schwer anzunehmen?\n\nAnregung zur Selbstreflexion\, 
+ keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und r
+ und um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familiena
+ ufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Danken üben
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-16@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270419T080000
+DTEND;TZID=Europe/Berlin:20270419T081500
+SUMMARY:Wochenimpuls 16: Ausgleich im Schlechten
+DESCRIPTION:Auch Verletzungen verlangen nach Ausgleich. Wer verletzt wurde
+ \, will zurückgeben. Eine Beziehung bleibt lebendig\, wenn man ein wenig
+  weniger zurückgibt\, als man bekommen hat. Rache\, die größer ist als
+  die Kränkung\, zerstört.\n\nÜBUNG\n1. Denken Sie an eine aktuelle Kr
+ änkung.\n2. Schreiben Sie auf\, was Sie dem anderen am liebsten zurückg
+ eben würden.\n3. Fragen Sie sich: Was wäre ein kleinerer\, fairer Ausgl
+ eich\, der die Beziehung nicht beendet?\n\nFRAGE FÜR DIESE WOCHE\nWo hal
+ te ich eine Rechnung offen\, die ich schließen könnte?\n\nAnregung zur 
+ Selbstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge
+ \, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm 
+ · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Ausgleich im Schlechten
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-17@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270426T080000
+DTEND;TZID=Europe/Berlin:20270426T081500
+SUMMARY:Wochenimpuls 17: Schuld und Unschuld
+DESCRIPTION:Wer eine Familie verlässt\, sich anders entscheidet oder erfo
+ lgreicher wird\, fühlt sich oft schuldig. Dieses Gefühl ist kein Beweis
+  für ein Unrecht. Häufig zeigt es nur\, dass man die Gruppe verlässt\,
+  zu der man gehörte. Bertram Böhm sagt dazu: „Für mich gibt es keine
+  Schuld\, nur Ereignisse.“\n\nÜBUNG\n1. Denken Sie an eine Entscheidun
+ g\, bei der Sie sich schuldig fühlen.\n2. Fragen Sie sich: Gegenüber we
+ m genau?\n3. Prüfen Sie: Habe ich jemandem geschadet\, oder bin ich nur 
+ anders als die anderen?\n\nFRAGE FÜR DIESE WOCHE\nWelche Schuld trage ic
+ h\, die eigentlich ein Abschied ist?\n\nAnregung zur Selbstreflexion\, ke
+ ine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und run
+ d um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienauf
+ stellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Schuld und Unschuld
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-18@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270503T080000
+DTEND;TZID=Europe/Berlin:20270503T081500
+SUMMARY:Wochenimpuls 18: Muttertag: Die Mutter nehmen
+DESCRIPTION:Am Muttertag zeigt sich in vielen Familien\, wie es um die Bez
+ iehung zur Mutter steht: mit Pflichtbesuch\, mit Freude oder mit Schweige
+ n. Die Mutter zu nehmen heißt\, das anzunehmen\, was sie geben konnte\, 
+ und den Rest bei ihr zu lassen.\n\nÜBUNG\n1. Schreiben Sie einen Brief a
+ n Ihre Mutter\, den Sie nicht abschicken.\n2. Beginnen Sie mit: „Was ic
+ h von dir bekommen habe\, ist …“\n3. Danach: „Was ich nicht bekomme
+ n habe\, lasse ich bei dir.“\n4. Heben Sie den Brief auf oder verbrenne
+ n Sie ihn\, wie es sich richtig anfühlt.\n\nFRAGE FÜR DIESE WOCHE\nWas 
+ erwarte ich von meiner Mutter immer noch?\n\nAnregung zur Selbstreflexion
+ \, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos un
+ d rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-famili
+ enaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Muttertag: Die Mutter nehmen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-19@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270510T080000
+DTEND;TZID=Europe/Berlin:20270510T081500
+SUMMARY:Wochenimpuls 19: Dreimal dieselbe Trennung
+DESCRIPTION:Wenn Beziehungen immer am gleichen Punkt enden\, liegt es selt
+ en nur an den jeweiligen Partnern. In Aufstellungen zeigt sich häufig ei
+ ne Bindung im Hintergrund: an einen Elternteil\, an eine frühere Liebe\,
+  an ein Familienschicksal.\n\nÜBUNG\n1. Schreiben Sie Ihre letzten Bezie
+ hungen untereinander.\n2. Notieren Sie zu jeder: Woran ist sie zerbrochen
+ ? In einem Satz.\n3. Lesen Sie die Sätze nacheinander. Welche Worte wied
+ erholen sich?\n4. Fragen Sie sich: Wen aus meiner Familie kenne ich mit g
+ enau diesem Satz?\n\nFRAGE FÜR DIESE WOCHE\nWem bin ich in meinen Bezieh
+ ungen treu?\n\nAnregung zur Selbstreflexion\, keine Therapie. In einer ak
+ uten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telefonsee
+ lsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Dreimal dieselbe Trennung
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-20@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270517T080000
+DTEND;TZID=Europe/Berlin:20270517T081500
+SUMMARY:Wochenimpuls 20: Frühere Partner
+DESCRIPTION:Frühere Partner gehören zum System\, besonders wenn es gemei
+ nsame Kinder gibt. Wer sie verachtet oder verschweigt\, macht es den neue
+ n Beziehungen schwer. Würdigen heißt nicht zurückwollen.\n\nÜBUNG\n1.
+  Denken Sie an einen früheren Partner oder eine frühere Partnerin.\n2. 
+ Sagen Sie innerlich: „Ich danke dir für das\, was du mir gegeben hast.
+  Was zwischen uns schiefging\, daran habe ich meinen Teil. Deinen lasse i
+ ch dir.“\n3. Spüren Sie nach\, ob sich etwas löst oder ob sich etwas 
+ sperrt.\n\nFRAGE FÜR DIESE WOCHE\nWer aus meiner Vergangenheit hat noch 
+ keinen guten Platz?\n\nAnregung zur Selbstreflexion\, keine Therapie. In 
+ einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, te
+ lefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Frühere Partner
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-21@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270524T080000
+DTEND;TZID=Europe/Berlin:20270524T081500
+SUMMARY:Wochenimpuls 21: Paar vor Eltern
+DESCRIPTION:In Familien mit Kindern gerät das Paar leicht aus dem Blick. 
+ Systemisch hat die Paarbeziehung Vorrang\, denn aus ihr sind die Kinder e
+ ntstanden. Kinder sind entlastet\, wenn ihre Eltern zuerst ein Paar sind.
+ \n\nÜBUNG\n1. Fragen Sie sich: Wann waren wir zuletzt zu zweit\, ohne ü
+ ber die Kinder zu sprechen?\n2. Planen Sie für diese Woche eine halbe St
+ unde nur als Paar.\n3. Wenn Sie getrennt sind: Wie sprechen Sie vor den K
+ indern über den anderen Elternteil?\n\nFRAGE FÜR DIESE WOCHE\nWo ist me
+ in Kind mein Partnerersatz geworden?\n\nEINLADUNG\nVormerken: Der nächst
+ e Aufstellungstag in Eching ist am Samstag\, 12. Juni 2027. Wer Aufstellu
+ ngen erst einmal erleben möchte\, kommt ohne eigenes Anliegen (50 €). 
+ boehm-familienaufstellungen.de/termine.html\n\nAnregung zur Selbstreflexi
+ on\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos 
+ und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-fami
+ lienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Paar vor Eltern
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-22@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270531T080000
+DTEND;TZID=Europe/Berlin:20270531T081500
+SUMMARY:Wochenimpuls 22: Ich und du und wir
+DESCRIPTION:In jeder Partnerschaft treffen zwei Herkunftsfamilien aufeinan
+ der\, mit ihren eigenen Regeln. Viele Paarstreits sind in Wahrheit Streit
+ s zwischen zwei Familien.\n\nÜBUNG\n1. Schreiben Sie drei Regeln auf\, d
+ ie in Ihrer Herkunftsfamilie galten (zum Beispiel: „Über Geld spricht 
+ man nicht“).\n2. Bitten Sie Ihren Partner oder Ihre Partnerin\, dasselb
+ e zu tun.\n3. Vergleichen Sie: Wo stoßen die Regeln aufeinander?\n\nFRAG
+ E FÜR DIESE WOCHE\nWelcher Streit in meiner Beziehung ist eigentlich ein
+  Familienstreit?\n\nAnregung zur Selbstreflexion\, keine Therapie. In ein
+ er akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telef
+ onseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Ich und du und wir
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-23@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270607T080000
+DTEND;TZID=Europe/Berlin:20270607T081500
+SUMMARY:Wochenimpuls 23: Was gewürdigt wird\, kann gehen
+DESCRIPTION:Eine Trennung wird leichter\, wenn man das Gute der Beziehung 
+ nicht nachträglich entwertet. Wer sagt „es war alles umsonst“\, blei
+ bt gebunden. Wer sagt „es war gut und es ist vorbei“\, wird frei.\n\n
+ ÜBUNG\n1. Schreiben Sie drei Dinge auf\, die in einer vergangenen Bezieh
+ ung gut waren.\n2. Schreiben Sie darunter: „Das bleibt. Und es ist vorb
+ ei.“\n3. Lesen Sie es laut. Wiederholen Sie es an drei Tagen dieser Woc
+ he.\n\nFRAGE FÜR DIESE WOCHE\nWas muss ich entwerten\, um gehen zu könn
+ en\, und brauche ich das wirklich?\n\nEINLADUNG\nAm Samstag\, 12. Juni 20
+ 27\, ist Aufstellungstag in Eching (10–17 Uhr). Zum Kennenlernen könne
+ n Sie ohne eigenes Anliegen dabei sein (50 €)\, eine eigene Aufstellung
+  kostet 250 € inkl. Vor- und Nachgespräch. Es gibt noch Plätze: boehm
+ -familienaufstellungen.de/termine.html\n\nAnregung zur Selbstreflexion\, 
+ keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und r
+ und um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familiena
+ ufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Was gewürdigt wird\, kann gehen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-24@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270614T080000
+DTEND;TZID=Europe/Berlin:20270614T081500
+SUMMARY:Wochenimpuls 24: Kinder zwischen den Stühlen
+DESCRIPTION:Kinder lieben beide Eltern. Wenn ein Elternteil den anderen ab
+ wertet\, gerät das Kind in einen Loyalitätskonflikt: Es kann nicht beid
+ e lieben\, ohne einen zu verraten. Das Recht regelt Umgang und Unterhalt.
+  Den inneren Frieden des Kindes regelt es nicht.\n\nÜBUNG\n1. Achten Sie
+  eine Woche lang darauf\, wie Sie über den anderen Elternteil sprechen\,
+  wenn Ihr Kind zuhört.\n2. Notieren Sie jeden abwertenden Satz\, ohne si
+ ch dafür zu verurteilen.\n3. Überlegen Sie für jeden Satz eine neutral
+ e Fassung.\n\nFRAGE FÜR DIESE WOCHE\nDarf mein Kind seinen anderen Elter
+ nteil lieben\, auch vor mir?\n\nAnregung zur Selbstreflexion\, keine Ther
+ apie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die
+  Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellung
+ en.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Kinder zwischen den Stühlen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-25@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270621T080000
+DTEND;TZID=Europe/Berlin:20270621T081500
+SUMMARY:Wochenimpuls 25: Die neue Familie
+DESCRIPTION:In Patchworkfamilien gibt es eine stille Reihenfolge: Die frü
+ here Familie war zuerst da. Neue Partner tun gut daran\, nicht an die Ste
+ lle des leiblichen Elternteils treten zu wollen. Das entlastet die Kinder
+  und die neue Beziehung.\n\nÜBUNG\n1. Zeichnen Sie Ihre Familie mit alle
+ n Beteiligten: frühere Partner\, Kinder aus beiden Beziehungen\, neue Pa
+ rtner.\n2. Prüfen Sie: Hat jeder Elternteil seinen Platz bei seinen Kind
+ ern?\n3. Wenn Sie Stiefelternteil sind: Sagen Sie innerlich zum Kind „I
+ ch bin nicht deine Mutter (dein Vater). Ich bin die Frau (der Mann) an de
+ r Seite deines Vaters (deiner Mutter).“\n\nFRAGE FÜR DIESE WOCHE\nWelc
+ hen Platz nehme ich ein\, der nicht meiner ist?\n\nAnregung zur Selbstref
+ lexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kosten
+ los und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-
+ familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Die neue Familie
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-26@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270628T080000
+DTEND;TZID=Europe/Berlin:20270628T081500
+SUMMARY:Wochenimpuls 26: Halbzeit
+DESCRIPTION:Das Jahr ist zur Hälfte vorbei. Ein guter Moment\, auf das Bi
+ ld vom Januar zurückzuschauen und zu prüfen\, was sich bewegt hat.\n\n
+ ÜBUNG\n1. Holen Sie das Blatt aus der ersten Woche hervor.\n2. Zeichnen 
+ Sie ein neues Bild: Wo stehen die Menschen heute?\n3. Legen Sie beide Bil
+ der nebeneinander. Was hat sich verändert\, was nicht?\n\nFRAGE FÜR DIE
+ SE WOCHE\nWelche Bewegung hat in diesem halben Jahr begonnen?\n\nAnregung
+  zur Selbstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeel
+ sorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram B
+ öhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Halbzeit
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-27@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270705T080000
+DTEND;TZID=Europe/Berlin:20270705T081500
+SUMMARY:Wochenimpuls 27: Darf ich erfolgreicher sein als meine Eltern?
+DESCRIPTION:Manche Menschen bremsen sich unbewusst\, sobald sie die Eltern
+  beruflich oder finanziell überholen würden. Erfolg fühlt sich dann an
+  wie Verrat. Die Loyalität ist ehrenwert\, aber sie hilft niemandem.\n\n
+ ÜBUNG\n1. Schreiben Sie auf\, was Ihr Vater und Ihre Mutter beruflich er
+ reicht haben und was ihnen verwehrt blieb.\n2. Schreiben Sie darunter\, w
+ as Sie selbst erreichen möchten.\n3. Sagen Sie innerlich zu Ihren Eltern
+ : „Ich mache etwas aus dem\, was ihr mir gegeben habt. Bitte schaut fre
+ undlich darauf.“\n\nFRAGE FÜR DIESE WOCHE\nWem bleibe ich treu\, wenn 
+ ich klein bleibe?\n\nAnregung zur Selbstreflexion\, keine Therapie. In ei
+ ner akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, tele
+ fonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Darf ich erfolgreicher sein als meine Eltern?
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-28@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270712T080000
+DTEND;TZID=Europe/Berlin:20270712T081500
+SUMMARY:Wochenimpuls 28: Geld in der Familie
+DESCRIPTION:Wie eine Familie mit Geld umging\, wirkt lange nach: Mangel\, 
+ Verlust\, Stolz\, Scham. Viele Sätze über Geld sind Familiensätze\, di
+ e nie geprüft wurden.\n\nÜBUNG\n1. Vervollständigen Sie spontan: „Ge
+ ld ist …“\, „Reiche Menschen sind …“\, „In unserer Familie ha
+ tte man …“\n2. Markieren Sie\, welcher Satz von wem stammt.\n3. Formu
+ lieren Sie einen Satz\, der heute für Sie stimmt.\n\nFRAGE FÜR DIESE WO
+ CHE\nWessen Satz über Geld spreche ich nach?\n\nAnregung zur Selbstrefle
+ xion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlo
+ s und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-fa
+ milienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Geld in der Familie
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-29@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270719T080000
+DTEND;TZID=Europe/Berlin:20270719T081500
+SUMMARY:Wochenimpuls 29: Arbeit ist auch ein System
+DESCRIPTION:Teams und Firmen folgen ähnlichen Ordnungen wie Familien: Zug
+ ehörigkeit\, Rangfolge\, Ausgleich. Wer ohne Abschied gehen musste\, hin
+ terlässt oft eine Lücke\, in die Nachfolger unbemerkt hineingeraten.\n\
+ nÜBUNG\n1. Denken Sie an Ihren Arbeitsplatz. Wer hatte Ihre Stelle vor I
+ hnen?\n2. Wissen Sie\, wie diese Person gegangen ist?\n3. Würdigen Sie i
+ nnerlich Ihre Vorgänger: „Du warst vor mir da. Ich mache jetzt hier we
+ iter\, auf meine Weise.“\n\nFRAGE FÜR DIESE WOCHE\nTrage ich am Arbeit
+ splatz etwas\, das nicht zu mir gehört?\n\nAnregung zur Selbstreflexion\
+ , keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und
+  rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familie
+ naufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Arbeit ist auch ein System
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-30@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270726T080000
+DTEND;TZID=Europe/Berlin:20270726T081500
+SUMMARY:Wochenimpuls 30: Familie oder Firma
+DESCRIPTION:In Familienunternehmen überlagern sich zwei Ordnungen. In der
+  Familie zählt Zugehörigkeit\, in der Firma Leistung und Funktion. Wo b
+ eides vermischt wird\, scheitern Nachfolge und Zusammenarbeit oft an Frag
+ en\, die keiner ausspricht.\n\nÜBUNG\n1. Wenn Sie in einem Familienbetri
+ eb arbeiten (oder einen kennen): Zeichnen Sie zwei Kreise\, Familie und F
+ irma.\n2. Tragen Sie jede Person dort ein\, wo sie hingehört. Manche geh
+ ören in beide.\n3. Fragen Sie sich: Welcher Konflikt gehört eigentlich 
+ in den anderen Kreis?\n\nFRAGE FÜR DIESE WOCHE\nWird in meiner Familie 
+ über Leistung entschieden\, wer dazugehört?\n\nAnregung zur Selbstrefle
+ xion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlo
+ s und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-fa
+ milienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Familie oder Firma
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-31@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270802T080000
+DTEND;TZID=Europe/Berlin:20270802T081500
+SUMMARY:Wochenimpuls 31: Das Eine oder das Andere
+DESCRIPTION:Viele Entscheidungen fühlen sich an wie eine Wahl zwischen zw
+ ei Übeln. Das Tetralemma\, eine Aufstellungsform von Insa Sparrer und Ma
+ tthias Varga von Kibéd\, öffnet den Blick über das Entweder-oder hinau
+ s.\n\nÜBUNG\n1. Schreiben Sie auf fünf Zettel: „Das Eine“\, „Das 
+ Andere“\, „Beides“\, „Keines von beiden“\, „All dies nicht un
+ d selbst das nicht“.\n2. Legen Sie sie auf den Boden. Tragen Sie Ihre E
+ ntscheidung ein (zum Beispiel: bleiben / gehen).\n3. Stellen Sie sich nac
+ heinander auf jeden Zettel. Bleiben Sie eine Minute und achten Sie auf K
+ örper und Gedanken.\n4. Wo war es am leichtesten?\n\nFRAGE FÜR DIESE WO
+ CHE\nWelche Möglichkeit habe ich bisher nicht in Betracht gezogen?\n\nAn
+ regung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Telef
+ onSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBer
+ tram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das Eine oder das Andere
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-32@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270809T080000
+DTEND;TZID=Europe/Berlin:20270809T081500
+SUMMARY:Wochenimpuls 32: Die Kraft der Ahnen
+DESCRIPTION:Hinter jedem von uns stehen Generationen von Menschen\, die ü
+ berlebt haben: Kriege\, Armut\, Verluste. Wer sich in diese Reihe stellt\
+ , findet oft eine Ruhe\, die nicht aus dem eigenen Leben allein kommt.\n\
+ nÜBUNG\n1. Stellen Sie sich aufrecht hin.\n2. Stellen Sie sich vor: Hint
+ er Ihnen stehen Ihre Eltern\, hinter ihnen die vier Großeltern\, dahinte
+ r die acht Urgroßeltern.\n3. Lehnen Sie sich innerlich leicht zurück.\n
+ 4. Wenn Sie wenig über Ihre Vorfahren wissen\, genügt das Bild: Sie all
+ e haben gelebt\, sonst wären Sie nicht hier.\n\nFRAGE FÜR DIESE WOCHE\n
+ Wer aus meiner Ahnenreihe gibt mir Kraft?\n\nAnregung zur Selbstreflexion
+ \, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos un
+ d rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-famili
+ enaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Die Kraft der Ahnen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-33@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270816T080000
+DTEND;TZID=Europe/Berlin:20270816T081500
+SUMMARY:Wochenimpuls 33: Das Wunder über Nacht
+DESCRIPTION:Wer nur über das Problem nachdenkt\, findet selten den Ausweg
+ . Die „Wunderfrage“ aus der lösungsorientierten Kurzzeittherapie nac
+ h Steve de Shazer dreht den Blick um.\n\nÜBUNG\n1. Stellen Sie sich vor\
+ , heute Nacht geschieht ein Wunder und Ihr Anliegen ist gelöst. Sie wiss
+ en es aber nicht\, weil Sie geschlafen haben.\n2. Woran merken Sie morgen
+  früh als Erstes\, dass etwas anders ist?\n3. Woran merken es die andere
+ n?\n4. Schreiben Sie drei kleine Zeichen auf. Probieren Sie eines diese W
+ oche aus.\n\nFRAGE FÜR DIESE WOCHE\nWas wäre das erste kleine Zeichen\,
+  dass es besser wird?\n\nAnregung zur Selbstreflexion\, keine Therapie. I
+ n einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, 
+ telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das Wunder über Nacht
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-34@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270823T080000
+DTEND;TZID=Europe/Berlin:20270823T081500
+SUMMARY:Wochenimpuls 34: Der Blick von außen
+DESCRIPTION:In einer Aufstellung sieht der Klient sein System zuerst von a
+ ußen. Das allein verändert schon viel. Auch im Alltag hilft es\, den ei
+ genen Platz einmal zu verlassen.\n\nÜBUNG\n1. Denken Sie an einen Konfli
+ kt mit einem Menschen.\n2. Stellen Sie zwei Stühle gegenüber: einen fü
+ r sich\, einen für den anderen. Setzen Sie sich nacheinander auf beide.\
+ n3. Stellen Sie sich dann seitlich daneben\, als stiller Beobachter. Was 
+ sehen Sie von hier?\n\nFRAGE FÜR DIESE WOCHE\nWas würde ein unbeteiligt
+ er Dritter in meinem Konflikt sehen?\n\nAnregung zur Selbstreflexion\, ke
+ ine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und run
+ d um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienauf
+ stellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Der Blick von außen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-35@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270830T080000
+DTEND;TZID=Europe/Berlin:20270830T081500
+SUMMARY:Wochenimpuls 35: Auf einer Skala
+DESCRIPTION:Veränderung geschieht selten in einem Sprung. Kleine Schritte
+  sind leichter zu sehen\, wenn man sie messbar macht.\n\nÜBUNG\n1. Wo st
+ ehen Sie heute mit Ihrem wichtigsten Anliegen auf einer Skala von 0 bis 1
+ 0?\n2. Warum nicht eine Zahl niedriger? Was haben Sie schon erreicht?\n3.
+  Was wäre ein halber Punkt mehr? Woran würden Sie ihn merken?\n\nFRAGE 
+ FÜR DIESE WOCHE\nWas habe ich schon geschafft\, das ich übersehe?\n\nAn
+ regung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Telef
+ onSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBer
+ tram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Auf einer Skala
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-36@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270906T080000
+DTEND;TZID=Europe/Berlin:20270906T081500
+SUMMARY:Wochenimpuls 36: Was wir erben
+DESCRIPTION:Wir erben nicht nur Geld und Häuser\, sondern Haltungen\, Auf
+ gaben und unerledigte Geschichten. Erbstreitigkeiten drehen sich deshalb 
+ selten nur um den Wert der Masse.\n\nÜBUNG\n1. Machen Sie zwei Listen: 
+ „Was ich materiell geerbt habe oder erben werde“ und „Was ich sonst
+  von meiner Familie übernommen habe“.\n2. Markieren Sie in beiden List
+ en: Was möchte ich behalten? Was möchte ich zurückgeben?\n\nFRAGE FÜR
+  DIESE WOCHE\nWelches Erbe in meiner Familie wiegt schwerer als sein Geld
+ wert?\n\nEINLADUNG\nVormerken: Der nächste Aufstellungstag in Eching ist
+  am Samstag\, 25. September 2027. Wer Aufstellungen erst einmal erleben m
+ öchte\, kommt ohne eigenes Anliegen (50 €). boehm-familienaufstellunge
+ n.de/termine.html\n\nAnregung zur Selbstreflexion\, keine Therapie. In ei
+ ner akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, tele
+ fonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Was wir erben
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-37@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270913T080000
+DTEND;TZID=Europe/Berlin:20270913T081500
+SUMMARY:Wochenimpuls 37: Wenn Geschwister streiten
+DESCRIPTION:Im Erbfall werden die Plätze unter Geschwistern neu verhandel
+ t. Wer sich zurückgesetzt fühlte\, kämpft jetzt um seinen Platz\, oft 
+ mit juristischen Mitteln für ein Anliegen\, das kein Gericht klären kan
+ n.\n\nÜBUNG\n1. Wenn Sie in einem Erbkonflikt stehen: Schreiben Sie auf\
+ , was Sie juristisch wollen.\n2. Schreiben Sie darunter\, was Sie eigentl
+ ich wollen. Anerkennung? Gerechtigkeit? Gesehen werden?\n3. Fragen Sie si
+ ch: Was davon kann ein Urteil mir geben?\n\nFRAGE FÜR DIESE WOCHE\nWorum
+  geht es mir wirklich\, wenn ich um das Erbe kämpfe?\n\nAnregung zur Sel
+ bstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, 
+ kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · 
+ boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wenn Geschwister streiten
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-38@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270920T080000
+DTEND;TZID=Europe/Berlin:20270920T081500
+SUMMARY:Wochenimpuls 38: Das Testament als Ordnung
+DESCRIPTION:Ein Testament regelt Vermögen. Es sendet aber auch eine Botsc
+ haft darüber\, wer gesehen wurde. Wer sein Testament mit Blick auf das g
+ anze System schreibt\, kann späteren Streit verhindern.\n\nÜBUNG\n1. We
+ nn Sie ein Testament haben oder planen: Lesen Sie es mit den Augen jedes 
+ Erben.\n2. Fragen Sie sich bei jedem: Fühlt er oder sie sich darin geseh
+ en?\n3. Notieren Sie\, was Sie Ihren Erben vielleicht zusätzlich in eine
+ m Brief sagen möchten. Rechtliche Fragen klären Sie bitte mit einem Anw
+ alt oder Notar.\n\nFRAGE FÜR DIESE WOCHE\nWelche Botschaft sende ich mit
+  meinem Erbe?\n\nEINLADUNG\nAm Samstag\, 25. September 2027\, ist Aufstel
+ lungstag in Eching (10–17 Uhr). Zum Kennenlernen können Sie ohne eigen
+ es Anliegen dabei sein (50 €)\, eine eigene Aufstellung kostet 250 € 
+ inkl. Vor- und Nachgespräch. Es gibt noch Plätze: boehm-familienaufstel
+ lungen.de/termine.html\n\nAnregung zur Selbstreflexion\, keine Therapie. 
+ In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\,
+  telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das Testament als Ordnung
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-39@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270927T080000
+DTEND;TZID=Europe/Berlin:20270927T081500
+SUMMARY:Wochenimpuls 39: Vom Nehmen der Eltern
+DESCRIPTION:Wer von den Eltern erbt\, tut gut daran\, das Erbe zu nehmen w
+ ie ein Geschenk\, ohne Vorwurf\, dass es zu wenig sei\, und ohne Schuldge
+ fühl\, dass es zu viel sei. Dann kann man etwas Eigenes daraus machen.\n
+ \nÜBUNG\n1. Denken Sie an etwas\, das Sie von Ihren Eltern bekommen habe
+ n\, materiell oder nicht.\n2. Sagen Sie innerlich: „Ich nehme es. Danke
+ . Ich mache etwas daraus.“\n3. Spüren Sie nach\, ob es sich leichter o
+ der schwerer anfühlt.\n4. Wenn Sie in Ihrer Familie Gewalt oder schwere 
+ Verletzungen erlebt haben: Dieser Dank gilt allein dem Leben\, nicht dem\
+ , was geschehen ist. Fühlt er sich nicht stimmig an\, lassen Sie die Üb
+ ung aus.\n\nFRAGE FÜR DIESE WOCHE\nWas habe ich bekommen\, aber nie wirk
+ lich angenommen?\n\nAnregung zur Selbstreflexion\, keine Therapie. In ein
+ er akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, telef
+ onseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Vom Nehmen der Eltern
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-40@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271004T080000
+DTEND;TZID=Europe/Berlin:20271004T081500
+SUMMARY:Wochenimpuls 40: Wenn die Eltern alt werden
+DESCRIPTION:Wenn Eltern pflegebedürftig werden\, scheint sich die Ordnung
+  umzukehren: Die Kinder geben\, die Eltern nehmen. Gut geht das\, wenn di
+ e Kinder dabei Kinder bleiben und den Eltern ihre Würde lassen.\n\nÜBUN
+ G\n1. Schreiben Sie auf\, was Sie für Ihre Eltern tun oder tun werden.\n
+ 2. Markieren Sie\, was Sie gern tun\, und was Sie aus Pflicht oder Schuld
+  tun.\n3. Fragen Sie sich: Was darf ich anderen überlassen\, ohne meine 
+ Eltern im Stich zu lassen?\n\nFRAGE FÜR DIESE WOCHE\nKann ich helfen\, o
+ hne mich über meine Eltern zu stellen?\n\nAnregung zur Selbstreflexion\,
+  keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und 
+ rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familien
+ aufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wenn die Eltern alt werden
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-41@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271011T080000
+DTEND;TZID=Europe/Berlin:20271011T081500
+SUMMARY:Wochenimpuls 41: Rechtzeitig ordnen
+DESCRIPTION:Vorsorgevollmacht\, Patientenverfügung\, Testament: Vieles\, 
+ was im Ernstfall Streit vermeidet\, lässt sich in ruhigen Zeiten regeln.
+  Das Gespräch darüber ist oft schwerer als das Dokument.\n\nÜBUNG\n1. 
+ Prüfen Sie: Welche Dokumente gibt es in Ihrer Familie schon?\n2. Wer wei
+ ß\, wo sie liegen?\n3. Nehmen Sie sich ein Gespräch vor\, das Sie bishe
+ r aufgeschoben haben. Fachliche Fragen klären Sie bitte mit Anwalt\, Not
+ ar oder Hausarzt.\n\nFRAGE FÜR DIESE WOCHE\nWelches Gespräch schiebe ic
+ h auf\, weil es nach Abschied klingt?\n\nEINLADUNG\nVormerken: Der nächs
+ te Aufstellungstag in Eching ist am Samstag\, 30. Oktober 2027. Wer Aufst
+ ellungen erst einmal erleben möchte\, kommt ohne eigenes Anliegen (50 
+ €). boehm-familienaufstellungen.de/termine.html\n\nAnregung zur Selbstr
+ eflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsorge\, kost
+ enlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boeh
+ m-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Rechtzeitig ordnen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-42@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271018T080000
+DTEND;TZID=Europe/Berlin:20271018T081500
+SUMMARY:Wochenimpuls 42: Wenn die Kinder gehen
+DESCRIPTION:Wenn Kinder ausziehen\, steht das Paar wieder allein da. Manch
+ e Ehe kommt in dieser Phase in eine Krise\, weil die Kinder lange das Gem
+ einsame waren. Es ist auch eine Chance.\n\nÜBUNG\n1. Wenn Ihre Kinder au
+ s dem Haus sind oder gehen: Schreiben Sie auf\, was Sie als Paar vor den 
+ Kindern verbunden hat.\n2. Was davon ist noch da?\n3. Was möchten Sie zu
+  zweit neu beginnen?\n\nFRAGE FÜR DIESE WOCHE\nWer bin ich\, wenn ich ni
+ cht gebraucht werde?\n\nAnregung zur Selbstreflexion\, keine Therapie. In
+  einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, t
+ elefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Wenn die Kinder gehen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-43@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271025T080000
+DTEND;TZID=Europe/Berlin:20271025T081500
+SUMMARY:Wochenimpuls 43: Schwellen bewusst überschreiten
+DESCRIPTION:Viele Kulturen begehen Übergänge mit Ritualen: Geburt\, Heir
+ at\, Abschied\, Ruhestand. Wo kein Ritual da ist\, bleibt der Übergang m
+ anchmal unvollendet.\n\nÜBUNG\n1. Denken Sie an einen Übergang\, der ge
+ rade ansteht oder kürzlich war.\n2. Legen Sie eine Schnur oder einen Sch
+ al als Schwelle auf den Boden.\n3. Sagen Sie vor der Schwelle\, was Sie z
+ urücklassen. Treten Sie darüber. Sagen Sie\, was Sie mitnehmen.\n\nFRAG
+ E FÜR DIESE WOCHE\nWelchen Übergang in meinem Leben habe ich nie richti
+ g vollzogen?\n\nEINLADUNG\nAm Samstag\, 30. Oktober 2027\, ist Aufstellun
+ gstag in Eching (10–17 Uhr). Zum Kennenlernen können Sie ohne eigenes 
+ Anliegen dabei sein (50 €)\, eine eigene Aufstellung kostet 250 € ink
+ l. Vor- und Nachgespräch. Es gibt noch Plätze: boehm-familienaufstellun
+ gen.de/termine.html\n\nAnregung zur Selbstreflexion\, keine Therapie. In 
+ einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die Uhr\, te
+ lefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Schwellen bewusst überschreiten
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-44@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271101T080000
+DTEND;TZID=Europe/Berlin:20271101T081500
+SUMMARY:Wochenimpuls 44: Allerheiligen: Die Toten haben ihren Platz
+DESCRIPTION:Die Verstorbenen gehören weiter zur Familie. Wenn sie gewürd
+ igt werden\, können sie gehen\, und die Lebenden können leben. Wo Traue
+ r nicht sein durfte\, bleibt sie oft in der Familie hängen.\n\nÜBUNG\n1
+ . Zünden Sie eine Kerze an.\n2. Nennen Sie die Namen der Verstorbenen Ih
+ rer Familie\, die Ihnen einfallen.\n3. Sagen Sie zu jedem einen Satz: „
+ Du gehörst dazu.“\n4. Löschen Sie die Kerze bewusst und wenden Sie si
+ ch wieder dem Leben zu.\n\nFRAGE FÜR DIESE WOCHE\nWessen Tod in meiner F
+ amilie ist nie betrauert worden?\n\nAnregung zur Selbstreflexion\, keine 
+ Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um
+  die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstel
+ lungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Allerheiligen: Die Toten haben ihren Platz
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-45@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271108T080000
+DTEND;TZID=Europe/Berlin:20271108T081500
+SUMMARY:Wochenimpuls 45: Was der Krieg hinterlassen hat
+DESCRIPTION:Viele Familien in Deutschland tragen bis heute an Krieg\, Fluc
+ ht und Vertreibung. Was die Großeltern nicht erzählen konnten\, wirkt o
+ ft in Kindern und Enkeln weiter: als Unruhe\, Sprachlosigkeit oder Angst 
+ ohne erkennbaren Grund. Der Volkstrauertag am 14. November ist ein Anlass
+ \, hinzuschauen.\n\nÜBUNG\n1. Schreiben Sie auf\, was Sie über die Krie
+ gszeit Ihrer Großeltern wissen: Wo waren sie? Was haben sie erlebt?\n2. 
+ Notieren Sie auch\, was Sie nicht wissen.\n3. Wenn noch jemand lebt\, der
+  fragen kann: Überlegen Sie\, ob Sie eine Frage stellen möchten.\n4. Ge
+ hen Sie behutsam vor. Wenn Sie das Thema stark aufwühlt\, holen Sie sich
+  Begleitung.\n\nFRAGE FÜR DIESE WOCHE\nWas habe ich von der Kriegsgenera
+ tion übernommen\, ohne es zu wissen?\n\nAnregung zur Selbstreflexion\, k
+ eine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und ru
+ nd um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienau
+ fstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Was der Krieg hinterlassen hat
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-46@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271115T080000
+DTEND;TZID=Europe/Berlin:20271115T081500
+SUMMARY:Wochenimpuls 46: Die Ausgeschlossenen
+DESCRIPTION:In fast jeder Familie gibt es jemanden\, der „nicht dazugeh
+ ört“: das schwarze Schaf\, der Verstoßene\, die Verschwiegene. System
+ isch gesehen verliert niemand sein Recht auf Zugehörigkeit. Wo jemand au
+ sgeschlossen wird\, übernimmt oft ein Späterer\, ohne es zu merken\, et
+ was von seinem Schicksal.\n\nÜBUNG\n1. Gibt es in Ihrer Familie jemanden
+ \, über den abfällig oder gar nicht gesprochen wird?\n2. Stellen Sie f
+ ür diese Person einen Gegenstand auf Ihr Familienbrett vom Januar.\n3. S
+ agen Sie innerlich: „Du gehörst auch dazu.“ Achten Sie darauf\, ob s
+ ich etwas im Bild entspannt.\n\nFRAGE FÜR DIESE WOCHE\nWem in meiner Fam
+ ilie ähnle ich\, ohne es zu wollen?\n\nAnregung zur Selbstreflexion\, ke
+ ine Therapie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und run
+ d um die Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienauf
+ stellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Die Ausgeschlossenen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-47@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271122T080000
+DTEND;TZID=Europe/Berlin:20271122T081500
+SUMMARY:Wochenimpuls 47: Täter und Opfer
+DESCRIPTION:Auch Menschen\, die Schuld auf sich geladen haben\, gehören z
+ ur Familie. Das heißt nicht\, ihre Taten zu entschuldigen. Was geschehen
+  ist\, bleibt bei dem\, der es getan hat. Nachgeborene müssen es weder t
+ ragen noch sühnen.\n\nÜBUNG\n1. Wenn es in Ihrer Familie jemanden mit s
+ chwerer Schuld gibt: Sagen Sie innerlich: „Was du getan hast\, bleibt b
+ ei dir. Ich trage es nicht für dich.“\n2. Achten Sie darauf\, ob diese
+ r Satz Sie entlastet oder aufwühlt.\n3. Wenn Sie selbst Gewalt erfahren 
+ haben\, ist diese Übung nicht der richtige Rahmen. Bitte suchen Sie daf
+ ür therapeutische Begleitung.\n\nFRAGE FÜR DIESE WOCHE\nWas trage ich\,
+  das nicht zu mir gehört?\n\nAnregung zur Selbstreflexion\, keine Therap
+ ie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die U
+ hr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellungen
+ .de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Täter und Opfer
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-48@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271129T080000
+DTEND;TZID=Europe/Berlin:20271129T081500
+SUMMARY:Wochenimpuls 48: Trauer hat ihre Zeit
+DESCRIPTION:Trauer ist kein Problem\, das man lösen muss. Sie ist die For
+ m\, in der Liebe weitergeht\, wenn jemand nicht mehr da ist. Sie braucht 
+ Zeit\, aber kein Dauerabonnement.\n\nÜBUNG\n1. Denken Sie an einen Verlu
+ st\, der Sie noch beschäftigt.\n2. Schreiben Sie dem Menschen drei Sätz
+ e: was Sie vermissen\, was Sie danken\, was Sie jetzt tun.\n3. Lesen Sie 
+ die Sätze laut und legen Sie das Blatt an einen Ort\, der Ihnen passend 
+ erscheint.\n\nFRAGE FÜR DIESE WOCHE\nHalte ich an der Trauer fest\, um a
+ n dem Menschen festzuhalten?\n\nAnregung zur Selbstreflexion\, keine Ther
+ apie. In einer akuten Krise: TelefonSeelsorge\, kostenlos und rund um die
+  Uhr\, telefonseelsorge.de.\n\nBertram Böhm · boehm-familienaufstellung
+ en.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Trauer hat ihre Zeit
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-49@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271206T080000
+DTEND;TZID=Europe/Berlin:20271206T081500
+SUMMARY:Wochenimpuls 49: Frieden schließen beginnt innen
+DESCRIPTION:Frieden mit der Familie heißt nicht\, sich mit allen zu verst
+ ehen. Oft heißt es nur: jedem seinen Platz lassen und den eigenen einneh
+ men. Das kann man auch\, wenn der andere nicht mitmacht.\n\nÜBUNG\n1. De
+ nken Sie an einen Menschen\, mit dem Sie im Unfrieden sind.\n2. Sagen Sie
+  innerlich: „Du hast deinen Platz. Ich habe meinen. Ich lasse dir deine
+ n.“\n3. Sie müssen dafür nichts tun und nichts sagen. Achten Sie nur 
+ darauf\, was dieser Satz in Ihnen bewegt.\n\nFRAGE FÜR DIESE WOCHE\nMit 
+ wem könnte ich Frieden schließen\, ohne dass er davon erfährt?\n\nAnre
+ gung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Telefon
+ Seelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertr
+ am Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Frieden schließen beginnt innen
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-50@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271213T080000
+DTEND;TZID=Europe/Berlin:20271213T081500
+SUMMARY:Wochenimpuls 50: Weihnachten mit der Familie
+DESCRIPTION:Weihnachten ist für viele das Fest\, an dem alte Familienmust
+ er am stärksten zurückkehren. Es hilft\, nicht zu viel zu erwarten\, un
+ d sich vorher klarzumachen\, welchen Platz man einnehmen möchte.\n\nÜBU
+ NG\n1. Stellen Sie das kommende Weihnachtsfest mit Gegenständen auf dem 
+ Tisch auf: Wer wird da sein?\n2. Wo stehen Sie? Wo möchten Sie stehen?\n
+ 3. Nehmen Sie sich einen Satz vor\, den Sie sich an den Festtagen innerli
+ ch sagen\, wenn es eng wird. Zum Beispiel: „Ich bin hier als Erwachsene
+ r.“\n\nFRAGE FÜR DIESE WOCHE\nWelchen Platz möchte ich dieses Jahr am
+  Familientisch einnehmen?\n\nEINLADUNG\nDie Termine für 2028 finden Sie\
+ , sobald sie feststehen\, auf boehm-familienaufstellungen.de/termine.html
+ . Wer im neuen Jahr eine eigene Aufstellung machen möchte\, kann sich sc
+ hon jetzt für ein Vorgespräch melden: 089 / 32 71 47 13.\n\nAnregung zu
+ r Selbstreflexion\, keine Therapie. In einer akuten Krise: TelefonSeelsor
+ ge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBertram Böh
+ m · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Weihnachten mit der Familie
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-51@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271220T080000
+DTEND;TZID=Europe/Berlin:20271220T081500
+SUMMARY:Wochenimpuls 51: Das Fest
+DESCRIPTION:In dieser Woche braucht es keine Übung. Nur eine Einladung: d
+ ie Menschen\, die da sind\, so zu nehmen\, wie sie sind. Und die\, die fe
+ hlen\, in Gedanken mit dazuzunehmen.\n\nÜBUNG\n1. Wenn Sie am Festtag am
+  Tisch sitzen: Schauen Sie für einen Moment jeden Menschen kurz an.\n2. 
+ Denken Sie still an jemanden\, der fehlt.\n3. Mehr ist nicht nötig.\n\nF
+ RAGE FÜR DIESE WOCHE\nWen nehme ich in Gedanken mit an den Tisch?\n\nAnr
+ egung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Telefo
+ nSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBert
+ ram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Das Fest
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wochenimpuls-2027-52@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271227T080000
+DTEND;TZID=Europe/Berlin:20271227T081500
+SUMMARY:Wochenimpuls 52: Rückblick auf das Jahr
+DESCRIPTION:Ein Jahr lang haben Sie auf Ihr System geschaut: Herkunft\, Ge
+ schwister\, Partnerschaft\, Arbeit\, Erbe\, Verlust. Zum Abschluss ein le
+ tzter Blick auf das Bild\, mit dem alles begann.\n\nÜBUNG\n1. Legen Sie 
+ das Blatt aus der ersten Januarwoche und das aus dem Juni nebeneinander.\
+ n2. Zeichnen Sie ein drittes Bild: Wo stehen die Menschen heute?\n3. Schr
+ eiben Sie darunter einen Satz\, den Sie ins neue Jahr mitnehmen.\n\nFRAGE
+  FÜR DIESE WOCHE\nWas ist in diesem Jahr an seinen Platz gekommen?\n\nAn
+ regung zur Selbstreflexion\, keine Therapie. In einer akuten Krise: Telef
+ onSeelsorge\, kostenlos und rund um die Uhr\, telefonseelsorge.de.\n\nBer
+ tram Böhm · boehm-familienaufstellungen.de
+URL:https://boehm-familienaufstellungen.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wochenimpuls: Rückblick auf das Jahr
+TRIGGER:PT0M
+END:VALARM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aufstellungstag-20270213@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270213T100000
+DTEND;TZID=Europe/Berlin:20270213T170000
+SUMMARY:Aufstellungstag mit Bertram Böhm in Eching
+DESCRIPTION:Nur mit Anmeldung.\n\nZum Kennenlernen: ohne eigenes Anliegen 
+ dabei sein\, 50 €.\nEigene Aufstellung: 250 € inklusive Vor- und Nach
+ gespräch.\n\nAnmeldung und Fragen: boehm-familienaufstellungen.de/termin
+ e.html
+LOCATION:ASZ Eching\, Bahnhofstraße 4\, 85386 Eching
+URL:https://boehm-familienaufstellungen.de/termine.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aufstellungstag-20270410@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270410T100000
+DTEND;TZID=Europe/Berlin:20270410T170000
+SUMMARY:Aufstellungstag mit Bertram Böhm in Eching
+DESCRIPTION:Nur mit Anmeldung.\n\nZum Kennenlernen: ohne eigenes Anliegen 
+ dabei sein\, 50 €.\nEigene Aufstellung: 250 € inklusive Vor- und Nach
+ gespräch.\n\nAnmeldung und Fragen: boehm-familienaufstellungen.de/termin
+ e.html
+LOCATION:ASZ Eching\, Bahnhofstraße 4\, 85386 Eching
+URL:https://boehm-familienaufstellungen.de/termine.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aufstellungstag-20270612@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270612T100000
+DTEND;TZID=Europe/Berlin:20270612T170000
+SUMMARY:Aufstellungstag mit Bertram Böhm in Eching
+DESCRIPTION:Nur mit Anmeldung.\n\nZum Kennenlernen: ohne eigenes Anliegen 
+ dabei sein\, 50 €.\nEigene Aufstellung: 250 € inklusive Vor- und Nach
+ gespräch.\n\nAnmeldung und Fragen: boehm-familienaufstellungen.de/termin
+ e.html
+LOCATION:ASZ Eching\, Bahnhofstraße 4\, 85386 Eching
+URL:https://boehm-familienaufstellungen.de/termine.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aufstellungstag-20270925@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20270925T100000
+DTEND;TZID=Europe/Berlin:20270925T170000
+SUMMARY:Aufstellungstag mit Bertram Böhm in Eching
+DESCRIPTION:Nur mit Anmeldung.\n\nZum Kennenlernen: ohne eigenes Anliegen 
+ dabei sein\, 50 €.\nEigene Aufstellung: 250 € inklusive Vor- und Nach
+ gespräch.\n\nAnmeldung und Fragen: boehm-familienaufstellungen.de/termin
+ e.html
+LOCATION:ASZ Eching\, Bahnhofstraße 4\, 85386 Eching
+URL:https://boehm-familienaufstellungen.de/termine.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aufstellungstag-20271030@boehm-familienaufstellungen.de
+DTSTAMP:20261226T052152Z
+DTSTART;TZID=Europe/Berlin:20271030T100000
+DTEND;TZID=Europe/Berlin:20271030T170000
+SUMMARY:Aufstellungstag mit Bertram Böhm in Eching
+DESCRIPTION:Nur mit Anmeldung.\n\nZum Kennenlernen: ohne eigenes Anliegen 
+ dabei sein\, 50 €.\nEigene Aufstellung: 250 € inklusive Vor- und Nach
+ gespräch.\n\nAnmeldung und Fragen: boehm-familienaufstellungen.de/termin
+ e.html
+LOCATION:ASZ Eching\, Bahnhofstraße 4\, 85386 Eching
+URL:https://boehm-familienaufstellungen.de/termine.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+/* Systemische Wochenimpulse 2027: Anmeldeseite, Kästen, Einblendung */
+.impuls-form { text-align: left; }
+.impuls-form .form-group { margin-bottom: var(--space-sm); }
+.impuls-form .btn { width: 100%; justify-content: center; }
+.impuls-form .impuls-form__hinweis { margin: var(--space-sm) 0 0; font-size: 0.8rem; line-height: 1.5; color: var(--color-text-light); }
+.impuls-form__falle { position: absolute; left: -9999px; width: 1px; height: 1px; }
+
+.impuls-start { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--space-xl); align-items: center; }
+.impuls-start h1 { max-width: none; }
+.impuls-kasten { background: var(--color-white); border: 1px solid var(--color-border); border-radius: 12px; padding: var(--space-lg); box-shadow: var(--shadow-md); scroll-margin-top: 6rem; }
+.impuls-kasten h2 { font-size: 1.5rem; margin-bottom: var(--space-sm); }
+.impuls-start__liste { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
+.impuls-start__liste li { position: relative; padding-left: 1.6rem; margin-bottom: 0.6rem; }
+.impuls-start__liste li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 0.6rem; height: 0.6rem; border-radius: 50%; border: 2px solid var(--color-primary); }
+
+.impuls-beispiel { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: var(--space-xl); align-items: center; }
+.impuls-beispiel img { width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow-lg); }
+.impuls-beispiel ol { padding-left: 1.3rem; margin: var(--space-sm) 0; }
+.impuls-beispiel li { margin-bottom: 0.4rem; }
+.impuls-beispiel__frage { background: var(--color-white); border-radius: 8px; padding: var(--space-sm) var(--space-md); font-family: var(--font-heading); }
+
+.impuls-teaser { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: var(--space-lg); align-items: center; max-width: 760px; margin: 0 auto; background: var(--color-white); border: 1px solid var(--color-border); border-radius: 12px; padding: var(--space-lg); }
+.impuls-teaser img { width: 100%; height: auto; border-radius: 4px; box-shadow: var(--shadow-md); }
+
+.impuls-wege { display: grid; gap: var(--space-md); max-width: 760px; margin: 0 auto; }
+.impuls-weg { background: var(--color-white); border: 1px solid var(--color-border); border-radius: 12px; padding: var(--space-lg); }
+.impuls-weg h2 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+.impuls-weg p:last-child { margin-bottom: 0; }
+
+.impuls-popup { position: fixed; right: 1.5rem; bottom: 1.5rem; z-index: 990; width: min(380px, calc(100vw - 2rem)); max-height: calc(100vh - 7rem); overflow-y: auto; background: var(--color-background); border: 1px solid var(--color-border); border-top: 5px solid var(--color-primary); border-radius: 12px; padding: var(--space-md); box-shadow: var(--shadow-lg); opacity: 0; transform: translateY(20px); transition: opacity 0.4s ease, transform 0.4s ease; }
+.impuls-popup.sichtbar { opacity: 1; transform: none; }
+.impuls-popup__zu { position: absolute; top: 0.25rem; right: 0.25rem; width: 44px; height: 44px; border: 0; background: none; font-size: 1.6rem; line-height: 1; color: var(--color-text-light); cursor: pointer; }
+.impuls-popup__oben { margin: 0 2.5rem 0.25rem 0; font-size: 0.8rem; font-weight: 600; color: var(--color-primary-dark); }
+.impuls-popup__titel { font-size: 1.35rem; margin: 0 2rem 0.4rem 0; }
+.impuls-popup__text { font-size: 0.95rem; line-height: 1.5; margin-bottom: var(--space-sm); }
+.impuls-popup__form label { margin-bottom: 0.25rem; }
+.impuls-popup__form input { padding: 0.65rem 0.875rem; }
+.impuls-popup__form .form-group { margin-bottom: 0.75rem; }
+.impuls-popup .impuls-form .impuls-form__hinweis { font-size: 0.75rem; }
+.impuls-popup__link { display: none; }
+
+@media (max-width: 860px) {
+  .impuls-start, .impuls-beispiel { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
+  .impuls-beispiel img { max-width: 240px; margin: 0 auto; display: block; }
+}
+@media (max-width: 600px) {
+  .impuls-kasten, .impuls-weg { padding: var(--space-md); }
+  .impuls-teaser { grid-template-columns: minmax(0, 1fr); padding: var(--space-md); }
+  .impuls-teaser img { max-width: 140px; margin: 0 auto; display: block; }
+  .impuls-weg .btn { width: 100%; justify-content: center; text-align: center; }
+  .impuls-popup { left: 0.75rem; right: 0.75rem; bottom: calc(0.75rem + env(safe-area-inset-bottom)); width: auto; }
+  .impuls-popup__form { display: none; }
+  .impuls-popup__link { display: flex; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .impuls-popup { transition: none; } }
+@media print { .impuls-popup { display: none; } }

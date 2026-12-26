@@ -220,8 +220,14 @@ blockquote {
 }
 
 .nav__logo-icon {
-  width: 40px;
-  height: 40px;
+  flex-shrink: 0;
+  width: 67px;
+  height: 46px;
+  color: var(--color-primary-dark);
+}
+
+.footer .nav__logo-icon {
+  color: var(--color-primary-light);
 }
 
 .nav__logo-text {
@@ -236,6 +242,12 @@ blockquote {
   font-size: 0.75rem;
   font-weight: 400;
   color: var(--color-text-light);
+}
+
+/* schmale Laptops: Name bleibt einzeilig, die Unterzeile entfällt nur in der Navigation */
+@media (min-width: 1121px) and (max-width: 1240px) {
+  .nav .nav__logo-text { white-space: nowrap; }
+  .nav .nav__logo-text span { display: none; }
 }
 
 .nav__links {
@@ -1274,6 +1286,63 @@ body.nav-open {
   }
 }
 
+/* Klappmenü auch auf Tablets: darunter passt die Menüzeile nicht neben das Logo */
+@media (max-width: 1120px) {
+  /* Mobile Nav */
+  .nav__toggle {
+    display: block;
+    z-index: 1001;
+  }
+
+  .nav__links {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(280px, 80vw);
+    height: 100vh;
+    height: 100dvh;
+    background: var(--color-white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5rem var(--space-lg) var(--space-lg);
+    transform: translateX(100%);
+    transition: transform var(--transition);
+    box-shadow: var(--shadow-lg);
+    gap: 0;
+    z-index: 1000;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav__links.open {
+    transform: translateX(0);
+  }
+
+  .nav__links li {
+    width: 100%;
+  }
+
+  .nav__links a {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--color-border);
+    width: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .nav__links a::after {
+    display: none;
+  }
+
+  .nav__cta {
+    margin-top: var(--space-sm);
+    text-align: center;
+    display: block !important;
+    width: 100% !important;
+    border-bottom: none !important;
+  }
+}
+
 @media (max-width: 768px) {
   h1 { font-size: 2rem; }
   h2 { font-size: 1.5rem; }
@@ -1356,60 +1425,6 @@ body.nav-open {
   .sidebar .termin-item {
     flex-direction: row;
     text-align: left;
-  }
-
-  /* Mobile Nav */
-  .nav__toggle {
-    display: block;
-    z-index: 1001;
-  }
-
-  .nav__links {
-    position: fixed;
-    top: 0;
-    right: 0;
-    width: min(280px, 80vw);
-    height: 100vh;
-    height: 100dvh;
-    background: var(--color-white);
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 5rem var(--space-lg) var(--space-lg);
-    transform: translateX(100%);
-    transition: transform var(--transition);
-    box-shadow: var(--shadow-lg);
-    gap: 0;
-    z-index: 1000;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .nav__links.open {
-    transform: translateX(0);
-  }
-
-  .nav__links li {
-    width: 100%;
-  }
-
-  .nav__links a {
-    display: block;
-    padding: 0.75rem 0;
-    border-bottom: 1px solid var(--color-border);
-    width: 100%;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  .nav__links a::after {
-    display: none;
-  }
-
-  .nav__cta {
-    margin-top: var(--space-sm);
-    text-align: center;
-    display: block !important;
-    width: 100% !important;
-    border-bottom: none !important;
   }
 
   .page-header {
@@ -1551,7 +1566,7 @@ body.nav-open {
     padding-right: max(var(--space-md), env(safe-area-inset-right));
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1120px) {
     .nav__links {
       padding-bottom: calc(var(--space-lg) + env(safe-area-inset-bottom));
     }
